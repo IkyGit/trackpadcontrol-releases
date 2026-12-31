@@ -1,2 +1,2 @@
 # trackpadcontrol-releases
-TrackpadControl macOS releases
+Turn Trackpad into numpad and media controller for MAC Silicon.
